@@ -1,0 +1,43 @@
+
+/* Fifth Section: Apple TV+ and AirPods Pro */
+
+.fifth-highlight-wrapper {
+    display: flex;
+    justify-content: space-between;
+    background: #fff;
+}
+
+.fifth-highlight-wrapper .left-side-wrapper {
+    background-image: url("../images/home/apple-tv-background.jpg");
+}
+
+.fifth-highlight-wrapper .right-side-wrapper {
+    background-image: url("../images/home/air-pods.jpg");
+    color: #fff;
+    background-size: initial;
+    background-color: #000;
+    background-position: bottom center;
+    height: 580px;
+}
+
+.fifth-highlight-wrapper .logo-wrapper {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.fifth-highlight-wrapper .tvshow-logo-wrapper {
+    padding: 180px 0 200px;
+}
+
+.fifth-highlight-wrapper .watch-more-wrapper a {
+    text-decoration: none;
+    font-size: 0.85em;
+    padding-top: 10px;
+}
+
+.fifth-highlight-wrapper .watch-more-wrapper a:after {
+    font-family: "FontAwesome";
+    font-weight: 900;
+    content: "\f144";
+    padding-left: 15px;
+}
